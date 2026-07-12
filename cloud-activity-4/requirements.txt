@@ -1,0 +1,14 @@
+# Runtime dependencies (pinned to avoid breaking changes on upgrades).
+fastapi==0.138.1
+uvicorn[standard]==0.49.0
+tortoise-orm==0.21.7
+asyncpg==0.31.0
+aerich==0.8.1
+pydantic-settings==2.14.2
+dependency-injector==4.49.1
+httpx==0.28.1
+python-multipart==0.0.32
+pypdf==5.9.0
+email-validator==2.3.0
+redis==8.0.1
+boto3==1.43.46
